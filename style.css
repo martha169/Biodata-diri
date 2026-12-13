@@ -1,0 +1,160 @@
+
+body{
+  background: #740505; /* maroon - background luar */
+  color: white;
+  padding: 20px;
+  line-height: 1.5;
+}
+
+/* Judul besar di atas */
+h1{
+  text-align: center;
+  font-size: 32px;
+  margin: 10px 0 20px 0;
+  letter-spacing: 1px;
+}
+
+/* Kotak utama hijau gelap */
+.container{
+  max-width: 800px;
+  margin: auto;
+  background: #0a1f1a; /* hijau gelap */
+  border: 2px solid white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Foto profil */
+.container img{
+  width: 180px;
+  height: 220px;
+  object-fit: cover;
+  border: 2px solid white;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+#sapaan{
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+/* Kotak cari */
+.cari{
+  width: 90%;
+  display: block;
+  margin: 15px auto;
+  padding: 11px 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #9b193a;
+  outline: none;
+}
+.cari:focus{
+  border: 2px solid #6b1014;
+}
+
+/* Judul tiap section - Merah Maroon */
+h2{
+  text-align: center;
+  background: #d43e3e;
+  padding: 9px;
+  margin-top: 30px;
+  margin-bottom: 12px;
+  font-size: 18px;
+  text-transform: uppercase;
+  border-radius: 6px;
+}
+
+/* Tabel biodata */
+table{
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+table td{
+  padding: 8px 5px;
+  font-size: 14px;
+  vertical-align: top;
+  border-bottom: 1px solid #bb1717;
+}
+
+table td:first-child{
+  width: 35%;
+  font-weight: bold;
+  color: #be1b39;
+}
+
+/* Hover baris biar enak dibaca */
+table tr:hover{
+  background: #123a2f;
+}
+
+/* Tombol */
+button{
+  display: block;
+  margin: 15px auto;
+  background: #0e8a5a;
+  color: white;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+button:hover{
+  background: #12a56d;
+  transform: scale(1.03);
+}
+
+.btn-row{
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.btn-row button{
+  margin: 0;
+}
+.btn-putih{
+  background: white;
+  color: #222;
+}
+
+/* Input ganti foto */
+input[type="file"]{
+  display: block;
+  margin: 10px auto;
+  font-size: 13px;
+}
+
+footer{
+  text-align: center;
+  font-size: 12px;
+  margin-top: 25px;
+  opacity: 0.7;
+}
+
+/* Biar bagus di HP */
+@media(max-width: 560px){
+  body{ padding: 10px; }
+  .container{ padding: 14px; }
+  table{ width: 100%; }
+  table td{ font-size: 13px; }
+  h1{ font-size: 26px; }
+}
+/* Kalau di-print jadi putih bersih */
+@media print{
+  body{ background: white; color: black; padding: 0; }
+  .container{ border: 1px solid black; background: white; color: black; }
+  h2{ background: #8d0808; color: black; }
+  .cari, .btn-row, button, input[type="file"]{ display: none; }
+  table td:first-child{ color: black; }
+}
